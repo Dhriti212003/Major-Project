@@ -7,7 +7,13 @@
 
     <h3>Edit your Listing</h3>
 
-    <form method="POST" action="/listings/<%= listing._id %>?_method=PUT">
+    <form
+      class="needs-validation"
+      data-bs-validate
+      novalidate
+      method="POST"
+      action="/listings/<%= listing._id %>?_method=PUT"
+    >
       <div class="mb-3">
         <label for="title" class="form-label">Title</label>
         <input
@@ -16,7 +22,9 @@
           value="<%= listing.title %>"
           type="text"
           class="form-control"
+          required
         />
+        <div class="invalid-feedback">Please enter a valid title</div>
       </div>
 
       <div class="mb-3">
@@ -25,9 +33,11 @@
           name="listing[description]"
           id="description"
           class="form-control"
+          required
         >
 <%= listing.description %></textarea
         >
+        <div class="invalid-feedback">Please enter a valid description</div>
       </div>
 
       <div class="mb-3">
@@ -48,9 +58,10 @@
             name="listing[price]"
             id="price"
             value="<%= listing.price %>"
-            type="number"
             class="form-control"
+            required
           />
+          <div class="invalid-feedback">Please enter a valid price</div>
         </div>
 
         <div class="mb-3 col-md-8">
@@ -61,7 +72,9 @@
             value="<%= listing.location %>"
             type="text"
             class="form-control"
+            required
           />
+          <div class="invalid-feedback">Please enter a valid location</div>
         </div>
       </div>
 
@@ -73,7 +86,9 @@
           value="<%= listing.country %>"
           type="text"
           class="form-control"
+          required
         />
+        <div class="invalid-feedback">Please enter a valid country</div>
       </div>
 
       <button class="btn btn-dark edit-btn">Edit</button>

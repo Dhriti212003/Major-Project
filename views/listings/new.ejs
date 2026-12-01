@@ -6,7 +6,13 @@
     <br />
     <h3>Create your Listing</h3>
 
-    <form method="POST" action="/listings">
+    <form
+      class="needs-validation"
+      data-bs-validate
+      novalidate
+      method="POST"
+      action="/listings"
+    >
       <div class="mb-3">
         <label for="title" class="form-label">Title</label>
         <input
@@ -15,7 +21,9 @@
           placeholder="Enter title"
           type="text"
           class="form-control"
+          required
         />
+        <div class="invalid-feedback">Please enter a valid title</div>
       </div>
 
       <div class="mb-3">
@@ -25,7 +33,9 @@
           id="description"
           placeholder="Enter description"
           class="form-control"
+          required
         ></textarea>
+        <div class="invalid-feedback">Please enter a valid description</div>
       </div>
 
       <div class="mb-3">
@@ -46,9 +56,10 @@
             name="listing[price]"
             id="price"
             placeholder="Enter price"
-            type="number"
             class="form-control"
+            required
           />
+          <div class="invalid-feedback">Please enter a valid price</div>
         </div>
 
         <div class="mb-3 col-md-8">
@@ -59,7 +70,9 @@
             placeholder="Enter location"
             type="text"
             class="form-control"
+            required
           />
+          <div class="invalid-feedback">Please enter a valid locaion</div>
         </div>
       </div>
 
@@ -71,7 +84,9 @@
           placeholder="Enter country"
           type="text"
           class="form-control"
+          required
         />
+        <div class="invalid-feedback">Please enter a valid country</div>
       </div>
 
       <button class="btn btn-dark add-btn">Add</button>
