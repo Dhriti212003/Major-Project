@@ -117,7 +117,7 @@ body {
 }
 
 /* Cards */
-.card {
+.listing-card {
   border: none !important;
   margin-bottom: 2rem;
 }
@@ -158,6 +158,7 @@ body {
 .edit-btn {
   background-color: #fe424d !important;
   border: none !important;
+  width: 80px;
 }
 
 /* Show Page */
