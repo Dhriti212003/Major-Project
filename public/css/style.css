@@ -22,8 +22,9 @@ body {
 
 .listing-card img {
   width: 100%;
-  height: 20rem;
+  height: 25rem;
   object-fit: cover;
+  border-radius: 1rem;
 }
 
 /* Navbar */
@@ -164,7 +165,7 @@ body {
 /* Show Page */
 
 .show-img {
-  height: 30vh;
+  height: 40vh;
 }
 
 .btns {
